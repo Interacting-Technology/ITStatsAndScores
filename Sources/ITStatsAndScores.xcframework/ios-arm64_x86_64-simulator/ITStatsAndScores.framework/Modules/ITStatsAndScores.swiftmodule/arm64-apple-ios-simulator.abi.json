@@ -38259,7 +38259,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureTableScreen\/ITSoccerFixtureTableScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 11676,
+      "offset": 11989,
       "length": 1,
       "value": "0"
     },
@@ -39281,7 +39281,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureStatisticsScreen\/ITSoccerFixtureStatisticsScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 13537,
+      "offset": 13845,
       "length": 1,
       "value": "0"
     },
@@ -55493,7 +55493,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/BasketballFixtureScreens\/ITBasketbllFixtureCompare\/Views\/BasketballFixtureComparePositionsView.swift",
       "kind": "BooleanLiteral",
-      "offset": 4242,
+      "offset": 4259,
       "length": 5,
       "value": "false"
     },
