@@ -17183,13 +17183,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "ITStatsAndScores"
-      },
-      {
-        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -46260,7 +46253,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITSuggestedFollowing\/SuggestedFollowingScreens\/SuggestedFollowingWelcomeScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 300,
+      "offset": 287,
       "length": 1,
       "value": "0"
     },
