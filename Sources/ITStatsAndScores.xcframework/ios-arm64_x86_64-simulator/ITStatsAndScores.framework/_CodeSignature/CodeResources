@@ -42,11 +42,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		/VqFcWvz/6a7Wtp6YN+11H+eweQ=
+		kmhrUlSEmuETk58vHnZu3YnYwK0=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		4tMtYGF0W8rKiS4bRDpsB9axW3M=
+		Dxg9xkQW5ElZrf5wQUoMaCWsJ0M=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Nv+ewTOaSQZUTD2GkI7BZz0yCj4=
+		QLo2JqhRMLLONPZI+txY6azQG9U=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		4tMtYGF0W8rKiS4bRDpsB9axW3M=
+		Dxg9xkQW5ElZrf5wQUoMaCWsJ0M=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		FsLZYovmedsW54e/Tzn3kOSe72M=
+		2mNjp8o68cg6IpwvUh/e3/7SqRE=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -131,10 +131,6 @@
 		<key>topCompetitions.json</key>
 		<data>
 		7uD0ZI2H9c4cnyWCk0PjL3oRY28=
-		</data>
-		<key>translations.json</key>
-		<data>
-		Gg5TxApL8MOsPRRpQcN/R1opcBA=
 		</data>
 		<key>worldCupTrophyAnimation.gif</key>
 		<data>
@@ -214,7 +210,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			ugbuw8pKIfS9PfTlFsBjuRstcnh1L6UGjmkadS7p8hw=
+			g2/SBbFlBYgUPkLQFPqmdddcxsUClInZDO8XJhPubl4=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -242,14 +238,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			rKJ4CONXyAzrnemVUclQPMlUVt32gEFsWzASOsWhDMw=
+			1cveC25nf+8cL92G0kAcsKFhZNT+RD8xoTbe3Uyc7R0=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			ugbuw8pKIfS9PfTlFsBjuRstcnh1L6UGjmkadS7p8hw=
+			g2/SBbFlBYgUPkLQFPqmdddcxsUClInZDO8XJhPubl4=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -277,7 +273,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			3eXib3aBXe1h2zSP2D9drTBEMpQafXCMcfvFHzAJ+o4=
+			svn5j4LsBwL1Wf139Iq2NLCezDc+5iTluF/D7ojMUn0=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
@@ -362,13 +358,6 @@
 			<key>hash2</key>
 			<data>
 			pWcj21R1E5AYbQ9FqylP5LWkJd7N+lPzNZrHolF+75U=
-			</data>
-		</dict>
-		<key>translations.json</key>
-		<dict>
-			<key>hash2</key>
-			<data>
-			e9hTmfYL0XOSoQk2b7fQ76VGvscJU7e3SI3CNPp3fTg=
 			</data>
 		</dict>
 		<key>worldCupTrophyAnimation.gif</key>
