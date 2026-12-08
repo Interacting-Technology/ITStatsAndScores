@@ -26091,34 +26091,6 @@
       "value": "false"
     },
     {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Views\/OverviewProbabilityBarView.swift",
-      "kind": "FloatLiteral",
-      "offset": 269,
-      "length": 3,
-      "value": "0.1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Views\/OverviewProbabilityBarView.swift",
-      "kind": "FloatLiteral",
-      "offset": 325,
-      "length": 3,
-      "value": "0.1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Views\/OverviewProbabilityBarView.swift",
-      "kind": "FloatLiteral",
-      "offset": 377,
-      "length": 3,
-      "value": "0.1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Views\/OverviewProbabilityBarView.swift",
-      "kind": "FloatLiteral",
-      "offset": 428,
-      "length": 3,
-      "value": "0.1"
-    },
-    {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Models\/OverviewMatchInfoData.swift",
       "kind": "StringLiteral",
       "offset": 1903,
@@ -42359,6 +42331,13 @@
       "value": "300"
     },
     {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionKnockoutMatches\/Views\/KnockoutRoundRowView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 11453,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Services\/InteractingTechnology\/Public_APIS\/ITStatsAndScoresAccess_Screens\/MainScreens\/ITStatsAndScoresAccess+PresentScoresScreen.swift",
       "kind": "BooleanLiteral",
       "offset": 2464,
@@ -46361,6 +46340,13 @@
       "offset": 684,
       "length": 25,
       "value": "\"CompetitionSearchScroll\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/Charts\/TwoSidesCompareBar\/TwoSidesCompareBarView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 4465,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITSuggestedFollowing\/ITSuggestedFollowingScreenModel.swift",
@@ -56130,35 +56116,35 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/DesignSystem\/DesignSystem.swift",
       "kind": "IntegerLiteral",
-      "offset": 3914,
+      "offset": 4195,
       "length": 2,
       "value": "96"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/DesignSystem\/DesignSystem.swift",
       "kind": "IntegerLiteral",
-      "offset": 3982,
+      "offset": 4263,
       "length": 2,
       "value": "48"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/DesignSystem\/DesignSystem.swift",
       "kind": "IntegerLiteral",
-      "offset": 4044,
+      "offset": 4325,
       "length": 3,
       "value": "103"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/DesignSystem\/DesignSystem.swift",
       "kind": "IntegerLiteral",
-      "offset": 4167,
+      "offset": 4448,
       "length": 2,
       "value": "84"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/DesignSystem\/DesignSystem.swift",
       "kind": "IntegerLiteral",
-      "offset": 4206,
+      "offset": 4487,
       "length": 2,
       "value": "76"
     },
@@ -56931,6 +56917,13 @@
       "offset": 727,
       "length": 8,
       "value": "7"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionPlayoffScreen\/Views\/BasketballKnockoutRoundRowView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 10974,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionTableScreen\/Models\/BaskeBasketballTeamStat.swift",
