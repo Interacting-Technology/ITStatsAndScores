@@ -6,7 +6,7 @@
 	<dict>
 		<key>Assets.car</key>
 		<data>
-		xu4rHe7SNu8+IXp4mktR9mlTJWE=
+		kYClKQ6QtZU/Jcv+GdDqtZon1Lw=
 		</data>
 		<key>DAZNTrim-Bold.otf</key>
 		<data>
@@ -42,11 +42,11 @@
 		</data>
 		<key>Info.plist</key>
 		<data>
-		E6UmXvp7YAoMO2B8gnOQFU4L7O0=
+		mNsKKLUaKE9u2DEhlE92obkpFxc=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.abi.json</key>
 		<data>
-		jLlQLS+VoF85K3wx2gMO9TBDuuY=
+		zReVnxMxxcVmL0jKXevmDEEnbgM=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -62,11 +62,11 @@
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		Qg1sRf8l8KQwKrksjMlK9U0ypxg=
+		RsPASE41/aBSUABb4CPQh46Fwco=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<data>
-		jLlQLS+VoF85K3wx2gMO9TBDuuY=
+		zReVnxMxxcVmL0jKXevmDEEnbgM=
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
 		<data>
@@ -82,7 +82,7 @@
 		</data>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.swiftmodule</key>
 		<data>
-		hPyd9GbpZN2zIynoGCZV1Zpwn3U=
+		3rTCrL7O05SPDd3rfzyVm0kyfVY=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -147,7 +147,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			qErlzdmTePlnbsOAu8Ke02Jl7s2aop6Zq3KX0qGaXvQ=
+			hmE7IY4FpuWQ3TlwxvqYhbnYr0wiVdD6ZwSt8YjVsao=
 			</data>
 		</dict>
 		<key>DAZNTrim-Bold.otf</key>
@@ -210,7 +210,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			h1nigqXWcwtObfejXkLyPJhG200h+XV/2CswgdQDnQU=
+			ux522M5SCK088WK9eX970b1NfvWBsq8x0VMyWjKcO2M=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/arm64-apple-ios-simulator.private.swiftinterface</key>
@@ -238,14 +238,14 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			XEVlXHYGrP3QEhAuprtRcf/ReBk/D+qh6JWE5LFAe40=
+			DQ2K7Lj2R2lqeUZVFYlk0sifo6b2lsDRQ2aipcPiQgo=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.abi.json</key>
 		<dict>
 			<key>hash2</key>
 			<data>
-			h1nigqXWcwtObfejXkLyPJhG200h+XV/2CswgdQDnQU=
+			ux522M5SCK088WK9eX970b1NfvWBsq8x0VMyWjKcO2M=
 			</data>
 		</dict>
 		<key>Modules/ITStatsAndScores.swiftmodule/x86_64-apple-ios-simulator.private.swiftinterface</key>
@@ -273,7 +273,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			wCG57xD604b6Co5q/vzeLDBBBoM5Q3+LHKKlJA2ZF+o=
+			oxq8VBUNFnhxtc4vI9HL2uKGnHXbiYKIfFqo8l+wyAc=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>
