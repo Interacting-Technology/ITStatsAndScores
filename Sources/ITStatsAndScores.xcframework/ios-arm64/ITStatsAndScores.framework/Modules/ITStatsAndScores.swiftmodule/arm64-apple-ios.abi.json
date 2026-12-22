@@ -946,6 +946,13 @@
       },
       {
         "kind": "Import",
+        "name": "Combine",
+        "printedName": "Combine",
+        "declKind": "Import",
+        "moduleName": "ITStatsAndScores"
+      },
+      {
+        "kind": "Import",
         "name": "Foundation",
         "printedName": "Foundation",
         "declKind": "Import",
@@ -1955,13 +1962,6 @@
         "declAttributes": [
           "RawDocComment"
         ]
-      },
-      {
-        "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
-        "declKind": "Import",
-        "moduleName": "ITStatsAndScores"
       },
       {
         "kind": "Import",
@@ -19356,6 +19356,13 @@
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
+        "moduleName": "ITStatsAndScores"
+      },
+      {
+        "kind": "Import",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
+        "declKind": "Import",
         "moduleName": "ITStatsAndScores",
         "declAttributes": [
           "RawDocComment"
@@ -26072,30 +26079,9 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/DetailsNavBar\/DetailsNavBarViewV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 7242,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/DetailsNavBar\/DetailsNavBarViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 7270,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/DetailsNavBar\/DetailsNavBarViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 7299,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/DetailsNavBar\/DetailsNavBarViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 7335,
-      "length": 5,
-      "value": "false"
+      "offset": 15805,
+      "length": 4,
+      "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/Models\/OverviewMatchInfoData.swift",
@@ -26541,21 +26527,14 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/Views\/BasketballFixtureScoreBoxView.swift",
       "kind": "BooleanLiteral",
-      "offset": 366,
+      "offset": 363,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/Views\/BasketballFixtureScoreBoxView.swift",
       "kind": "BooleanLiteral",
-      "offset": 408,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/Views\/BasketballFixtureScoreBoxView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 449,
+      "offset": 404,
       "length": 5,
       "value": "false"
     },
@@ -27268,45 +27247,10 @@
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
-      "kind": "FloatLiteral",
-      "offset": 412,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 470,
+      "offset": 465,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 873,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 930,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1006,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreen.swift",
-      "kind": "StringLiteral",
-      "offset": 1093,
-      "length": 31,
-      "value": "\"ITFixtureOverviewScreenScroll\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Models\/Days\/Sport.swift",
@@ -36530,21 +36474,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureLineupsScreenV2\/ITFixtureLineupsScreenV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 439,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureLineupsScreenV2\/ITFixtureLineupsScreenV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 514,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureLineupsScreenV2\/ITFixtureLineupsScreenV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 589,
+      "offset": 875,
       "length": 5,
       "value": "false"
     },
@@ -36726,21 +36656,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureScoreBoxViewV2.swift",
       "kind": "BooleanLiteral",
-      "offset": 368,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureScoreBoxViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 410,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureScoreBoxViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 675,
+      "offset": 252,
       "length": 5,
       "value": "false"
     },
@@ -36775,9 +36691,16 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/StatsKeyMoments\/FixtureKeyMomentsViewModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 372,
+      "offset": 290,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/StatsKeyMoments\/FixtureKeyMomentsViewModel.swift",
+      "kind": "Array",
+      "offset": 334,
+      "length": 2,
+      "value": "[]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballFixtures\/ITBasketbalLitelFixtures\/ITBasketballLiteFixtureScreenModel.swift",
@@ -38175,98 +38098,84 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 3094,
+      "offset": 3193,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 3313,
+      "offset": 3221,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 4082,
+      "offset": 4013,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 7693,
+      "offset": 4991,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 7968,
+      "offset": 9364,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 7997,
+      "offset": 10083,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
+      "kind": "BooleanLiteral",
+      "offset": 12916,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
+      "kind": "BooleanLiteral",
+      "offset": 14595,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
+      "kind": "BooleanLiteral",
+      "offset": 16128,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "IntegerLiteral",
-      "offset": 8032,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
-      "kind": "BooleanLiteral",
-      "offset": 8840,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
-      "kind": "IntegerLiteral",
-      "offset": 11095,
-      "length": 2,
-      "value": "-1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
-      "kind": "BooleanLiteral",
-      "offset": 11132,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
-      "kind": "BooleanLiteral",
-      "offset": 11177,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
-      "kind": "IntegerLiteral",
-      "offset": 14542,
+      "offset": 19947,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "IntegerLiteral",
-      "offset": 16299,
+      "offset": 21704,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/iOS26\/LiquidGlassButtonEffect.swift",
       "kind": "BooleanLiteral",
-      "offset": 16338,
+      "offset": 21743,
       "length": 5,
       "value": "false"
     },
@@ -38280,56 +38189,56 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "Array",
-      "offset": 881,
+      "offset": 465,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1123,
+      "offset": 707,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1163,
+      "offset": 747,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1239,
+      "offset": 823,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1299,
+      "offset": 883,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1359,
+      "offset": 943,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1435,
+      "offset": 1019,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1676,
+      "offset": 1260,
       "length": 5,
       "value": "false"
     },
@@ -39343,29 +39252,8 @@
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureStatisticsScreen\/ITSoccerFixtureStatisticsScreen.swift",
-      "kind": "BooleanLiteral",
-      "offset": 669,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureStatisticsScreen\/ITSoccerFixtureStatisticsScreen.swift",
-      "kind": "BooleanLiteral",
-      "offset": 744,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureStatisticsScreen\/ITSoccerFixtureStatisticsScreen.swift",
-      "kind": "BooleanLiteral",
-      "offset": 819,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureStatisticsScreen\/ITSoccerFixtureStatisticsScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 13845,
+      "offset": 13925,
       "length": 1,
       "value": "0"
     },
@@ -43355,56 +43243,56 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1200,
+      "offset": 837,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1256,
+      "offset": 893,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1297,
+      "offset": 934,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1370,
+      "offset": 1007,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1428,
+      "offset": 1065,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1488,
+      "offset": 1125,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1892,
+      "offset": 1529,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1966,
+      "offset": 1603,
       "length": 5,
       "value": "false"
     },
@@ -43677,7 +43565,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreen.swift",
       "kind": "StringLiteral",
-      "offset": 772,
+      "offset": 767,
       "length": 31,
       "value": "\"ITFixtureOverviewScreenScroll\""
     },
@@ -44672,13 +44560,6 @@
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/SegmentsAndStatisticsScreenV2\/SegmentsAndStatisticsScreenModelV2.swift",
       "kind": "BooleanLiteral",
       "offset": 749,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/SegmentsAndStatisticsScreenV2\/Views\/SegmentsAndStatisticsNavBarViewV2.swift",
-      "kind": "BooleanLiteral",
-      "offset": 3323,
       "length": 5,
       "value": "false"
     },
@@ -46813,7 +46694,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/ITSoccerLiteCompetitionScreen\/ITSoccerLiteCompetitionScreen.swift",
       "kind": "StringLiteral",
-      "offset": 760,
+      "offset": 755,
       "length": 31,
       "value": "\"ITFixtureOverviewScreenScroll\""
     },
@@ -47870,98 +47751,98 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1188,
+      "offset": 829,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1244,
+      "offset": 885,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1285,
+      "offset": 926,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1358,
+      "offset": 999,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1416,
+      "offset": 1057,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1476,
+      "offset": 1117,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1793,
+      "offset": 1434,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2034,
+      "offset": 1675,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26107,
+      "offset": 23712,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26118,
+      "offset": 23723,
       "length": 8,
       "value": "1"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26136,
+      "offset": 23741,
       "length": 5,
       "value": "2"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26151,
+      "offset": 23756,
       "length": 5,
       "value": "3"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26166,
+      "offset": 23771,
       "length": 9,
       "value": "4"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 26185,
+      "offset": 23790,
       "length": 12,
       "value": "5"
     },
@@ -50494,78 +50375,71 @@
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
-      "kind": "Array",
-      "offset": 1263,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1509,
+      "offset": 1483,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1571,
+      "offset": 1545,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1636,
+      "offset": 1610,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1707,
+      "offset": 1681,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 1806,
+      "offset": 1780,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1867,
+      "offset": 1841,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1916,
+      "offset": 1890,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1969,
+      "offset": 1943,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2266,
+      "offset": 2240,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureOverviewScreen\/ITSoccerFixtureOverviewScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 40320,
+      "offset": 40276,
       "length": 5,
       "value": "false"
     },
@@ -51459,6 +51333,55 @@
       "value": "100"
     },
     {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26638,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 27305,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
+      "kind": "BooleanLiteral",
+      "offset": 27347,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureNavigationBar.swift",
+      "kind": "StringLiteral",
+      "offset": 77,
+      "length": 15,
+      "value": "\"FixtureScroll\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureNavigationBar.swift",
+      "kind": "IntegerLiteral",
+      "offset": 125,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureNavigationBar.swift",
+      "kind": "IntegerLiteral",
+      "offset": 161,
+      "length": 1,
+      "value": "0"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureNavigationBar.swift",
+      "kind": "IntegerLiteral",
+      "offset": 197,
+      "length": 1,
+      "value": "0"
+    },
+    {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Models\/Fixture\/SupportingModels\/SoccerFormation.swift",
       "kind": "StringLiteral",
       "offset": 200,
@@ -51755,7 +51678,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/ITBasketballLiteTeam\/ITBasketballLiteTeamScreen.swift",
       "kind": "StringLiteral",
-      "offset": 751,
+      "offset": 746,
       "length": 31,
       "value": "\"ITFixtureOverviewScreenScroll\""
     },
@@ -55948,7 +55871,7 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/ITSoccerLiteTeamScreen\/ITSoccerLiteTeamScreen.swift",
       "kind": "StringLiteral",
-      "offset": 739,
+      "offset": 734,
       "length": 31,
       "value": "\"ITFixtureOverviewScreenScroll\""
     },
@@ -57229,455 +57152,455 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13460,
+      "offset": 11861,
       "length": 5,
       "value": "\"111\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13513,
+      "offset": 11914,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13582,
+      "offset": 11983,
       "length": 3,
       "value": "\"a\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13593,
+      "offset": 11994,
       "length": 6,
       "value": "\"aaaa\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13684,
+      "offset": 12085,
       "length": 3,
       "value": "\"b\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13695,
+      "offset": 12096,
       "length": 6,
       "value": "\"bbbb\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 13782,
+      "offset": 12183,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 13796,
+      "offset": 12197,
       "length": 14,
       "value": "[(\"a\", 3), (\"b\", 0)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 13981,
+      "offset": 12382,
       "length": 18,
       "value": "[(\"a\", \"3\"), (\"b\", \"0\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14050,
+      "offset": 12451,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14104,
+      "offset": 12505,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 14159,
+      "offset": 12560,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14340,
+      "offset": 12741,
       "length": 5,
       "value": "\"222\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14391,
+      "offset": 12792,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14458,
+      "offset": 12859,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14469,
+      "offset": 12870,
       "length": 6,
       "value": "\"Some\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14558,
+      "offset": 12959,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14569,
+      "offset": 12970,
       "length": 13,
       "value": "\"Second team\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14661,
+      "offset": 13062,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 14675,
+      "offset": 13076,
       "length": 14,
       "value": "[(\"1\", 3), (\"2\", 0)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 14848,
+      "offset": 13249,
       "length": 18,
       "value": "[(\"1\", \"3\"), (\"2\", \"0\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14915,
+      "offset": 13316,
       "length": 5,
       "value": "\"47'\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 14968,
+      "offset": 13369,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15021,
+      "offset": 13422,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15206,
+      "offset": 13607,
       "length": 5,
       "value": "\"222\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15257,
+      "offset": 13658,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15324,
+      "offset": 13725,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15335,
+      "offset": 13736,
       "length": 6,
       "value": "\"Some\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15424,
+      "offset": 13825,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15435,
+      "offset": 13836,
       "length": 13,
       "value": "\"Second team\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15527,
+      "offset": 13928,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 15541,
+      "offset": 13942,
       "length": 14,
       "value": "[(\"1\", 3), (\"2\", 0)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 15717,
+      "offset": 14118,
       "length": 18,
       "value": "[(\"1\", \"3\"), (\"2\", \"0\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15784,
+      "offset": 14185,
       "length": 5,
       "value": "\"47'\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 15837,
+      "offset": 14238,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 15890,
+      "offset": 14291,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16076,
+      "offset": 14477,
       "length": 5,
       "value": "\"333\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16134,
+      "offset": 14535,
       "length": 7,
       "value": "\"16:00\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16213,
+      "offset": 14614,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16224,
+      "offset": 14625,
       "length": 6,
       "value": "\"Some\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16320,
+      "offset": 14721,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16331,
+      "offset": 14732,
       "length": 13,
       "value": "\"Second team\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16655,
+      "offset": 15056,
       "length": 7,
       "value": "\"16:00\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16717,
+      "offset": 15118,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 16777,
+      "offset": 15178,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 16967,
+      "offset": 15368,
       "length": 5,
       "value": "\"111\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17020,
+      "offset": 15421,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17089,
+      "offset": 15490,
       "length": 3,
       "value": "\"a\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17100,
+      "offset": 15501,
       "length": 6,
       "value": "\"aaaa\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17191,
+      "offset": 15592,
       "length": 3,
       "value": "\"b\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17202,
+      "offset": 15603,
       "length": 6,
       "value": "\"bbbb\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17289,
+      "offset": 15690,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17303,
+      "offset": 15704,
       "length": 16,
       "value": "[(\"a\", 21), (\"b\", 19)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17382,
+      "offset": 15783,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17396,
+      "offset": 15797,
       "length": 16,
       "value": "[(\"a\", 19), (\"b\", 21)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17475,
+      "offset": 15876,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17489,
+      "offset": 15890,
       "length": 16,
       "value": "[(\"a\", 21), (\"b\", 19)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17568,
+      "offset": 15969,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17582,
+      "offset": 15983,
       "length": 16,
       "value": "[(\"a\", 19), (\"b\", 21)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17661,
+      "offset": 16062,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17675,
+      "offset": 16076,
       "length": 16,
       "value": "[(\"a\", 15), (\"b\", 16)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "Dictionary",
-      "offset": 17862,
+      "offset": 16263,
       "length": 20,
       "value": "[(\"a\", \"95\"), (\"b\", \"96\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17933,
+      "offset": 16334,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "StringLiteral",
-      "offset": 17987,
+      "offset": 16388,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/SoccerFixtureNavBarView.swift",
       "kind": "BooleanLiteral",
-      "offset": 18042,
+      "offset": 16443,
       "length": 5,
       "value": "false"
     },
@@ -62538,48 +62461,6 @@
       "offset": 4311,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "FloatLiteral",
-      "offset": 419,
-      "length": 3,
-      "value": "1.0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "BooleanLiteral",
-      "offset": 477,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 876,
-      "length": 1,
-      "value": "1"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 933,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "IntegerLiteral",
-      "offset": 1009,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreen.swift",
-      "kind": "StringLiteral",
-      "offset": 1096,
-      "length": 31,
-      "value": "\"ITFixtureOverviewScreenScroll\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Services\/Providers\/LivePollingProviders\/PollingLiveMatchFixtureInfoProvider.swift",
@@ -67484,56 +67365,56 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "Array",
-      "offset": 893,
+      "offset": 473,
       "length": 2,
       "value": "[]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1135,
+      "offset": 715,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1175,
+      "offset": 755,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1251,
+      "offset": 831,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1311,
+      "offset": 891,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1371,
+      "offset": 951,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1447,
+      "offset": 1027,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/ITBasketballLiteCompetition\/ITBasketballLiteCompetitionScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1732,
+      "offset": 1312,
       "length": 5,
       "value": "false"
     },
@@ -69689,21 +69570,21 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/SectionPickers\/BaseSectionPicker\/SectionPickerViewV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 3902,
+      "offset": 4025,
       "length": 2,
       "value": "24"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/SectionPickers\/BaseSectionPicker\/SectionPickerViewV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 3955,
+      "offset": 4078,
       "length": 2,
       "value": "40"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/SharedUI\/Views\/SectionPickers\/BaseSectionPicker\/SectionPickerViewV2.swift",
       "kind": "IntegerLiteral",
-      "offset": 4010,
+      "offset": 4133,
       "length": 1,
       "value": "2"
     },
@@ -69783,20 +69664,6 @@
       "offset": 1766,
       "length": 5,
       "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/StatsKeyMoments\/FixtureKeyMomentsView.swift",
-      "kind": "BooleanLiteral",
-      "offset": 390,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/Views\/StatsKeyMoments\/FixtureKeyMomentsView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 2939,
-      "length": 1,
-      "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/StatTableList\/Models\/TeamTableWinsLossesDrawsRow.swift",
@@ -72754,85 +72621,78 @@
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
-      "kind": "Array",
-      "offset": 955,
-      "length": 2,
-      "value": "[]"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1674,
+      "offset": 1741,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1736,
+      "offset": 1803,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1797,
+      "offset": 1864,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1858,
+      "offset": 1925,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1923,
+      "offset": 1990,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1987,
+      "offset": 2054,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2091,
+      "offset": 2158,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2137,
+      "offset": 2204,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2553,
+      "offset": 2620,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2887,
+      "offset": 2954,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/ITSoccerLiteFixtureScreen\/ITSoccerLiteFixtureScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2920,
+      "offset": 2987,
       "length": 4,
       "value": "true"
     },
