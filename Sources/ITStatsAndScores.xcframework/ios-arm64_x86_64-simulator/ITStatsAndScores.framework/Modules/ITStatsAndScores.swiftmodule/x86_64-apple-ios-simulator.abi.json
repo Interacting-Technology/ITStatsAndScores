@@ -815,15 +815,18 @@
       },
       {
         "kind": "Import",
-        "name": "Combine",
-        "printedName": "Combine",
+        "name": "SwiftUI",
+        "printedName": "SwiftUI",
         "declKind": "Import",
-        "moduleName": "ITStatsAndScores"
+        "moduleName": "ITStatsAndScores",
+        "declAttributes": [
+          "RawDocComment"
+        ]
       },
       {
         "kind": "Import",
-        "name": "SwiftUI",
-        "printedName": "SwiftUI",
+        "name": "Foundation",
+        "printedName": "Foundation",
         "declKind": "Import",
         "moduleName": "ITStatsAndScores",
         "declAttributes": [
@@ -17805,6 +17808,13 @@
       },
       {
         "kind": "Import",
+        "name": "UIKit",
+        "printedName": "UIKit",
+        "declKind": "Import",
+        "moduleName": "ITStatsAndScores"
+      },
+      {
+        "kind": "Import",
         "name": "SwiftUI",
         "printedName": "SwiftUI",
         "declKind": "Import",
@@ -24713,20 +24723,6 @@
       },
       {
         "kind": "Import",
-        "name": "UIKit",
-        "printedName": "UIKit",
-        "declKind": "Import",
-        "moduleName": "ITStatsAndScores"
-      },
-      {
-        "kind": "Import",
-        "name": "SwiftUI",
-        "printedName": "SwiftUI",
-        "declKind": "Import",
-        "moduleName": "ITStatsAndScores"
-      },
-      {
-        "kind": "Import",
         "name": "DeveloperToolsSupport",
         "printedName": "DeveloperToolsSupport",
         "declKind": "Import",
@@ -25519,168 +25515,161 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2191,
+      "offset": 2280,
+      "length": 4,
+      "value": "true"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2346,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2258,
+      "offset": 2403,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2315,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 2370,
+      "offset": 2458,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 2521,
+      "offset": 2609,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2779,
+      "offset": 2867,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3056,
+      "offset": 3144,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3110,
+      "offset": 3198,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3176,
+      "offset": 3264,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3243,
+      "offset": 3331,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3309,
+      "offset": 3460,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 3437,
-      "length": 4,
-      "value": "true"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 3480,
+      "offset": 3503,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 9848,
+      "offset": 9937,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 16266,
+      "offset": 14287,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 16412,
+      "offset": 14433,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49211,
+      "offset": 47175,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49231,
+      "offset": 47195,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49716,
+      "offset": 47680,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49737,
+      "offset": 47701,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49813,
+      "offset": 47777,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49834,
+      "offset": 47798,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49910,
+      "offset": 47874,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 49930,
+      "offset": 47894,
       "length": 4,
       "value": "true"
     },
@@ -38777,63 +38766,63 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 653,
+      "offset": 672,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 724,
+      "offset": 743,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1010,
+      "offset": 1029,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1096,
+      "offset": 1115,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1469,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1789,
+      "offset": 1612,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1838,
+      "offset": 1661,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 2035,
+      "offset": 1858,
       "length": 28,
       "value": "\"Competition Matches Polled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2232,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballCompetitions\/BasketballCompetitionScreens\/ITBasketballCompetitionMatchesScreen\/ITBasketballCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 28798,
+      "offset": 25046,
       "length": 49,
       "value": "\"Should poll live matches in Competition Matches\""
     },
@@ -43299,70 +43288,70 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 580,
+      "offset": 599,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 651,
+      "offset": 670,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 941,
+      "offset": 960,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1027,
+      "offset": 1046,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1400,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1822,
+      "offset": 1641,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1871,
+      "offset": 1690,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 2076,
+      "offset": 1895,
       "length": 21,
       "value": "\"Team Matches Polled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2387,
+      "offset": 2255,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2296,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerTeams\/SoccerTeamScreens\/ITSoccerTeamMatchesScreen\/ITSoccerTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 33380,
+      "offset": 29628,
       "length": 42,
       "value": "\"Should poll live matches in Team Matches\""
     },
@@ -43957,588 +43946,588 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 418,
+      "offset": 1297,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 433,
+      "offset": 1312,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 488,
+      "offset": 1367,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 499,
+      "offset": 1378,
       "length": 6,
       "value": "\"Some\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 576,
+      "offset": 1455,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 587,
+      "offset": 1466,
       "length": 13,
       "value": "\"Second team\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 667,
+      "offset": 1546,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "Dictionary",
-      "offset": 681,
+      "offset": 1560,
       "length": 14,
       "value": "[(\"1\", 3), (\"2\", 0)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "Dictionary",
-      "offset": 825,
+      "offset": 1704,
       "length": 18,
       "value": "[(\"1\", \"3\"), (\"2\", \"0\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 880,
+      "offset": 1759,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 920,
+      "offset": 1799,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "BooleanLiteral",
-      "offset": 965,
+      "offset": 1844,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1117,
+      "offset": 1996,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1132,
+      "offset": 2011,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1187,
+      "offset": 2066,
       "length": 3,
       "value": "\"1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1198,
+      "offset": 2077,
       "length": 10,
       "value": "\"Barcelna\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1279,
+      "offset": 2158,
       "length": 3,
       "value": "\"2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1290,
+      "offset": 2169,
       "length": 9,
       "value": "\"Almeria\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1366,
+      "offset": 2245,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "Dictionary",
-      "offset": 1380,
+      "offset": 2259,
       "length": 14,
       "value": "[(\"1\", 3), (\"2\", 0)]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "Dictionary",
-      "offset": 1524,
+      "offset": 2403,
       "length": 18,
       "value": "[(\"1\", \"1\"), (\"2\", \"1\")]"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1579,
+      "offset": 2458,
       "length": 4,
       "value": "\"FT\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1619,
+      "offset": 2498,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "BooleanLiteral",
-      "offset": 1664,
+      "offset": 2543,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 1868,
+      "offset": 2747,
       "length": 1,
       "value": "1"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 1968,
+      "offset": 2847,
       "length": 12,
       "value": "\"Matchday 1\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 2091,
+      "offset": 2970,
       "length": 14,
       "value": "\"31 Dec. 2022\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 2294,
+      "offset": 3173,
       "length": 1,
       "value": "2"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 2394,
+      "offset": 3273,
       "length": 12,
       "value": "\"Matchday 2\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 2517,
+      "offset": 3396,
       "length": 13,
       "value": "\"1 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 2913,
+      "offset": 3792,
       "length": 1,
       "value": "3"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 3013,
+      "offset": 3892,
       "length": 12,
       "value": "\"Matchday 3\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 3136,
+      "offset": 4015,
       "length": 13,
       "value": "\"2 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 3338,
+      "offset": 4217,
       "length": 1,
       "value": "4"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 3438,
+      "offset": 4317,
       "length": 12,
       "value": "\"Matchday 4\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 3561,
+      "offset": 4440,
       "length": 13,
       "value": "\"3 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 4151,
+      "offset": 5030,
       "length": 1,
       "value": "5"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 4251,
+      "offset": 5130,
       "length": 12,
       "value": "\"Matchday 5\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 4374,
+      "offset": 5253,
       "length": 13,
       "value": "\"4 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 4964,
+      "offset": 5843,
       "length": 1,
       "value": "6"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 5064,
+      "offset": 5943,
       "length": 12,
       "value": "\"Matchday 6\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 5187,
+      "offset": 6066,
       "length": 13,
       "value": "\"5 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 5486,
+      "offset": 6365,
       "length": 1,
       "value": "7"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 5586,
+      "offset": 6465,
       "length": 12,
       "value": "\"Matchday 7\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 5709,
+      "offset": 6588,
       "length": 13,
       "value": "\"6 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 6396,
+      "offset": 7275,
       "length": 1,
       "value": "8"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 6496,
+      "offset": 7375,
       "length": 12,
       "value": "\"Matchday 8\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 6619,
+      "offset": 7498,
       "length": 13,
       "value": "\"7 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 7015,
+      "offset": 7894,
       "length": 1,
       "value": "9"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 7115,
+      "offset": 7994,
       "length": 12,
       "value": "\"Matchday 9\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 7238,
+      "offset": 8117,
       "length": 13,
       "value": "\"8 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 7634,
+      "offset": 8513,
       "length": 2,
       "value": "10"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 7735,
+      "offset": 8614,
       "length": 13,
       "value": "\"Matchday 10\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 7859,
+      "offset": 8738,
       "length": 13,
       "value": "\"9 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 8255,
+      "offset": 9134,
       "length": 2,
       "value": "11"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 8356,
+      "offset": 9235,
       "length": 13,
       "value": "\"Matchday 11\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 8480,
+      "offset": 9359,
       "length": 14,
       "value": "\"10 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 8877,
+      "offset": 9756,
       "length": 2,
       "value": "12"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 8978,
+      "offset": 9857,
       "length": 13,
       "value": "\"Matchday 12\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 9102,
+      "offset": 9981,
       "length": 14,
       "value": "\"11 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 9499,
+      "offset": 10378,
       "length": 2,
       "value": "13"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 9600,
+      "offset": 10479,
       "length": 13,
       "value": "\"Matchday 13\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 9724,
+      "offset": 10603,
       "length": 14,
       "value": "\"12 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 10121,
+      "offset": 11000,
       "length": 2,
       "value": "14"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 10222,
+      "offset": 11101,
       "length": 13,
       "value": "\"Matchday 14\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 10346,
+      "offset": 11225,
       "length": 14,
       "value": "\"13 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 10743,
+      "offset": 11622,
       "length": 2,
       "value": "15"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 10844,
+      "offset": 11723,
       "length": 13,
       "value": "\"Matchday 15\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 10968,
+      "offset": 11847,
       "length": 14,
       "value": "\"14 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 11365,
+      "offset": 12244,
       "length": 2,
       "value": "16"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 11466,
+      "offset": 12345,
       "length": 13,
       "value": "\"Matchday 16\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 11590,
+      "offset": 12469,
       "length": 14,
       "value": "\"15 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 11987,
+      "offset": 12866,
       "length": 2,
       "value": "17"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 12088,
+      "offset": 12967,
       "length": 13,
       "value": "\"Matchday 17\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 12212,
+      "offset": 13091,
       "length": 14,
       "value": "\"16 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 12609,
+      "offset": 13488,
       "length": 2,
       "value": "18"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 12710,
+      "offset": 13589,
       "length": 13,
       "value": "\"Matchday 18\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 12834,
+      "offset": 13713,
       "length": 14,
       "value": "\"17 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 13231,
+      "offset": 14110,
       "length": 2,
       "value": "19"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 13332,
+      "offset": 14211,
       "length": 13,
       "value": "\"Matchday 19\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 13456,
+      "offset": 14335,
       "length": 14,
       "value": "\"18 Jan. 2023\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "IntegerLiteral",
-      "offset": 13853,
+      "offset": 14732,
       "length": 2,
       "value": "20"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 13954,
+      "offset": 14833,
       "length": 13,
       "value": "\"Matchday 20\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/SectionAndMatch\/Models\/CompetitionSectionAndMatcheRows.swift",
       "kind": "StringLiteral",
-      "offset": 14078,
+      "offset": 14957,
       "length": 14,
       "value": "\"19 Jan. 2023\""
     },
@@ -47602,34 +47591,6 @@
       "value": "25.0"
     },
     {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/Views\/SportsHeaderAndDayPicker\/DayPickerScrollerView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 264,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/Views\/SportsHeaderAndDayPicker\/DayPickerScrollerView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 925,
-      "length": 1,
-      "value": "7"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/Views\/SportsHeaderAndDayPicker\/DayPickerScrollerView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 975,
-      "length": 1,
-      "value": "5"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/Views\/SportsHeaderAndDayPicker\/DayPickerScrollerView.swift",
-      "kind": "StringLiteral",
-      "offset": 1063,
-      "length": 11,
-      "value": "\"dayScroll\""
-    },
-    {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerFixtures\/SoccerFixtureScreens\/ITSoccerFixtureLineupsScreenV2\/Views\/FixtureFormation\/FixtureLineupsFormationViewModelV2.swift",
       "kind": "StringLiteral",
       "offset": 272,
@@ -47884,63 +47845,63 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 645,
+      "offset": 664,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 716,
+      "offset": 735,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1002,
+      "offset": 1021,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1088,
+      "offset": 1107,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1461,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1781,
+      "offset": 1604,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1830,
+      "offset": 1653,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 2068,
+      "offset": 1891,
       "length": 28,
       "value": "\"Competition Matches Polled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2265,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 32750,
+      "offset": 28998,
       "length": 49,
       "value": "\"Should poll live matches in Competition Matches\""
     },
@@ -51321,37 +51282,37 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
       "kind": "IntegerLiteral",
-      "offset": 838,
-      "length": 1,
-      "value": "0"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
-      "kind": "IntegerLiteral",
-      "offset": 26190,
+      "offset": 24024,
       "length": 3,
       "value": "100"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
       "kind": "IntegerLiteral",
-      "offset": 26638,
+      "offset": 24472,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
       "kind": "BooleanLiteral",
-      "offset": 27305,
+      "offset": 25139,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
       "kind": "BooleanLiteral",
-      "offset": 27347,
+      "offset": 25181,
       "length": 5,
       "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureScoreBoxView.swift",
+      "kind": "IntegerLiteral",
+      "offset": 26749,
+      "length": 1,
+      "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Shared_Screens_Views_Models_Contollers\/Views\/FixtureScoreBox\/FixtureNavigationBar.swift",
@@ -55626,70 +55587,70 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "IntegerLiteral",
-      "offset": 588,
+      "offset": 607,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 659,
+      "offset": 678,
       "length": 2,
       "value": "\"\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 949,
+      "offset": 968,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1035,
+      "offset": 1054,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1408,
-      "length": 5,
-      "value": "false"
-    },
-    {
-      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
-      "kind": "BooleanLiteral",
-      "offset": 1830,
+      "offset": 1649,
       "length": 4,
       "value": "true"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 1879,
+      "offset": 1698,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 2084,
+      "offset": 1903,
       "length": 21,
       "value": "\"Team Matches Polled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "BooleanLiteral",
-      "offset": 2395,
+      "offset": 2263,
+      "length": 5,
+      "value": "false"
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
+      "kind": "BooleanLiteral",
+      "offset": 2304,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Basketball\/ITBasketballTeams\/BasketballTeamScreens\/ITBasketballTeamMatchesScreen\/ITBasketballTeamMatchesScreenModel.swift",
       "kind": "StringLiteral",
-      "offset": 30583,
+      "offset": 26831,
       "length": 42,
       "value": "\"Should poll live matches in Team Matches\""
     },
@@ -61380,14 +61341,14 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 14451,
+      "offset": 14582,
       "length": 1,
       "value": "0"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/ITScores\/ITScoresScreen.swift",
       "kind": "IntegerLiteral",
-      "offset": 14649,
+      "offset": 14780,
       "length": 1,
       "value": "0"
     },
@@ -69591,14 +69552,14 @@
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 529,
+      "offset": 455,
       "length": 5,
       "value": "false"
     },
     {
       "filePath": "\/Users\/jonathan\/Development\/Production\/IOS\/SDK-StatsAndScores\/Frameworks\/ITStatsAndScores\/ITStatsAndScores\/Screens\/Sports\/Soccer\/ITSoccerCompetitions\/SoccerCompetitionScreens\/ITSoccerCompetitionMatchesScreen\/ITSoccerCompetitionMatchesScreen.swift",
       "kind": "BooleanLiteral",
-      "offset": 693,
+      "offset": 619,
       "length": 5,
       "value": "false"
     },
@@ -72727,1295 +72688,1330 @@
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 623,
+      "offset": 551,
       "length": 10,
       "value": "\"c01_Neon\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 760,
+      "offset": 710,
       "length": 11,
       "value": "\"c02_Smoky\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 900,
+      "offset": 872,
       "length": 12,
       "value": "\"c03_Tarmac\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1039,
+      "offset": 1033,
       "length": 11,
       "value": "\"c04_Ebony\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1175,
+      "offset": 1191,
       "length": 10,
       "value": "\"c05_Mako\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1316,
+      "offset": 1354,
       "length": 13,
       "value": "\"c06_Asphalt\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1462,
+      "offset": 1522,
       "length": 14,
       "value": "\"c07_Concrete\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1601,
+      "offset": 1683,
       "length": 10,
       "value": "\"c08_Iron\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1740,
+      "offset": 1844,
       "length": 12,
       "value": "\"c09_Primer\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 1889,
+      "offset": 2015,
       "length": 16,
       "value": "\"c10_Lighthouse\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2032,
+      "offset": 2180,
       "length": 11,
       "value": "\"c11_Chalk\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2178,
+      "offset": 2348,
       "length": 15,
       "value": "\"c12_NeonHover\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2328,
+      "offset": 2520,
       "length": 15,
       "value": "\"c13_MakoHover\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2485,
+      "offset": 2699,
       "length": 19,
       "value": "\"c_misc01_BlueDark\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2648,
+      "offset": 2884,
       "length": 20,
       "value": "\"c_misc02_BlueLight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2812,
+      "offset": 3070,
       "length": 20,
       "value": "\"c_misc03_FieldDark\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 2978,
+      "offset": 3258,
       "length": 21,
       "value": "\"c_misc04_FieldLight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3143,
+      "offset": 3445,
       "length": 20,
       "value": "\"c_misc05_FieldTint\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3307,
+      "offset": 3631,
       "length": 20,
       "value": "\"c_misc06_AmberDark\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3471,
+      "offset": 3817,
       "length": 20,
       "value": "\"c_misc07_AmberTint\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3637,
+      "offset": 4005,
       "length": 21,
       "value": "\"c_misc08_GlovesDark\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3806,
+      "offset": 4196,
       "length": 22,
       "value": "\"c_misc09_GlovesLight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 3974,
+      "offset": 4386,
       "length": 21,
       "value": "\"c_misc10_GlovesTint\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4129,
+      "offset": 4563,
       "length": 14,
       "value": "\"colorBlue300\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4277,
+      "offset": 4733,
       "length": 14,
       "value": "\"colorBlue500\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4427,
+      "offset": 4905,
       "length": 15,
       "value": "\"colorBrand500\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4578,
+      "offset": 5078,
       "length": 15,
       "value": "\"colorGreen400\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4729,
+      "offset": 5251,
       "length": 15,
       "value": "\"colorGreen600\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 4882,
+      "offset": 5426,
       "length": 16,
       "value": "\"colorNeutral50\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5038,
+      "offset": 5604,
       "length": 17,
       "value": "\"colorNeutral550\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5195,
+      "offset": 5783,
       "length": 17,
       "value": "\"colorNeutral600\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5352,
+      "offset": 5962,
       "length": 17,
       "value": "\"colorNeutral700\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5509,
+      "offset": 6141,
       "length": 17,
       "value": "\"colorNeutral750\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5666,
+      "offset": 6320,
       "length": 17,
       "value": "\"colorNeutral800\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5823,
+      "offset": 6499,
       "length": 17,
       "value": "\"colorNeutral850\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 5978,
+      "offset": 6676,
       "length": 16,
       "value": "\"colorOrange600\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6126,
+      "offset": 6846,
       "length": 13,
       "value": "\"colorRed500\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6271,
+      "offset": 7013,
       "length": 13,
       "value": "\"darkTopSide\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6424,
+      "offset": 7188,
       "length": 17,
       "value": "\"lightBottomSide\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6569,
+      "offset": 7355,
       "length": 11,
       "value": "\"lightLead\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6710,
+      "offset": 7518,
       "length": 12,
       "value": "\"lightTrail\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 6854,
+      "offset": 7684,
       "length": 13,
       "value": "\"neutralGray\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7003,
+      "offset": 7855,
       "length": 15,
       "value": "\"oversightDark\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7156,
+      "offset": 8030,
       "length": 16,
       "value": "\"oversightLight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7302,
+      "offset": 8198,
       "length": 12,
       "value": "\"randomGray\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7563,
+      "offset": 8517,
       "length": 19,
       "value": "\"arrowDownAndRight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7710,
+      "offset": 8686,
       "length": 11,
       "value": "\"arrowLeft\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7853,
+      "offset": 8851,
       "length": 13,
       "value": "\"arrowRewind\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 7990,
+      "offset": 9010,
       "length": 9,
       "value": "\"arrowUp\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8149,
+      "offset": 9191,
       "length": 22,
       "value": "\"ascendingWideChevron\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8312,
+      "offset": 9376,
       "length": 18,
       "value": "\"basketball_shirt\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8493,
+      "offset": 9579,
       "length": 30,
       "value": "\"basketball_shirt_alpha_black\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8686,
+      "offset": 9794,
       "length": 30,
       "value": "\"basketball_shirt_alpha_white\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 8851,
+      "offset": 9981,
       "length": 15,
       "value": "\"bell_selected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9005,
+      "offset": 10157,
       "length": 17,
       "value": "\"bell_unselected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9164,
+      "offset": 10358,
+      "length": 28,
+      "value": "\"bracketsMergeBottomRounded\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10562,
+      "length": 24,
+      "value": "\"bracketsMergeTopHigher\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10764,
+      "length": 25,
+      "value": "\"bracketsMergeTopRounded\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 10961,
+      "length": 22,
+      "value": "\"bracketsVerticalLine\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 11147,
       "length": 18,
       "value": "\"calendarSelector\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9325,
+      "offset": 11330,
       "length": 19,
       "value": "\"checkbox_selected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9491,
+      "offset": 11518,
       "length": 21,
       "value": "\"checkbox_unselected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9656,
+      "offset": 11705,
       "length": 19,
       "value": "\"chevronDownYellow\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 9824,
+      "offset": 11895,
       "length": 22,
       "value": "\"chevronInCircle_left\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10012,
+      "offset": 12105,
       "length": 31,
       "value": "\"chevronInCircle_left_disabled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10194,
+      "offset": 12309,
       "length": 23,
       "value": "\"chevronInCircle_right\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10385,
+      "offset": 12522,
       "length": 32,
       "value": "\"chevronInCircle_right_disabled\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10549,
+      "offset": 12708,
       "length": 13,
       "value": "\"chevronLeft\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10696,
+      "offset": 12877,
       "length": 14,
       "value": "\"chevronRight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 10852,
+      "offset": 13055,
       "length": 18,
       "value": "\"chevronSmallDown\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11014,
+      "offset": 13239,
       "length": 19,
       "value": "\"chevronSmallRight\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11171,
+      "offset": 13418,
       "length": 16,
       "value": "\"chevronSmallUp\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11321,
+      "offset": 13590,
       "length": 14,
       "value": "\"circleHolder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11465,
+      "offset": 13756,
       "length": 12,
       "value": "\"coachShirt\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11637,
+      "offset": 13950,
       "length": 27,
       "value": "\"competitionCupPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11818,
+      "offset": 14153,
       "length": 24,
       "value": "\"competitionPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 11994,
+      "offset": 14351,
       "length": 23,
       "value": "\"contestantPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12157,
+      "offset": 14536,
       "length": 17,
       "value": "\"cupAuroraEffect\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12332,
+      "offset": 14733,
       "length": 26,
       "value": "\"cupContestantPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12492,
+      "offset": 14915,
       "length": 14,
       "value": "\"cupShineGold\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12644,
+      "offset": 15089,
       "length": 16,
       "value": "\"cupShineSilver\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12788,
+      "offset": 15255,
       "length": 11,
       "value": "\"cwcTrophy\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 12951,
+      "offset": 15440,
       "length": 23,
       "value": "\"descendingTallChevron\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13106,
+      "offset": 15617,
       "length": 13,
       "value": "\"dialogueBox\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13267,
+      "offset": 15800,
       "length": 21,
       "value": "\"exclamationPointBox\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13442,
+      "offset": 15997,
       "length": 24,
       "value": "\"exclamationPointCircle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13614,
+      "offset": 16191,
       "length": 21,
       "value": "\"feedAllCompetitions\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13771,
+      "offset": 16370,
       "length": 15,
       "value": "\"feedFollowing\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 13934,
+      "offset": 16555,
       "length": 21,
       "value": "\"feedTopCompetitions\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14093,
+      "offset": 16736,
       "length": 16,
       "value": "\"filterSelector\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14239,
+      "offset": 16904,
       "length": 12,
       "value": "\"grayCircle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14419,
+      "offset": 17106,
       "length": 32,
       "value": "\"ind_participant_SubInOutArrows\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14611,
+      "offset": 17320,
       "length": 28,
       "value": "\"ind_participant_basketBall\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14787,
+      "offset": 17518,
       "length": 22,
       "value": "\"ind_participant_goal\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 14977,
+      "offset": 17730,
       "length": 32,
       "value": "\"ind_participant_goalAndOwnGoal\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15163,
+      "offset": 17938,
       "length": 25,
       "value": "\"ind_participant_ownGoal\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15342,
+      "offset": 18139,
       "length": 25,
       "value": "\"ind_participant_redCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15539,
+      "offset": 18358,
       "length": 34,
       "value": "\"ind_participant_secondYellowCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15733,
+      "offset": 18574,
       "length": 28,
       "value": "\"ind_participant_subInArrow\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 15923,
+      "offset": 18786,
       "length": 29,
       "value": "\"ind_participant_subOutArrow\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16112,
+      "offset": 18997,
       "length": 28,
       "value": "\"ind_participant_yellowCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16267,
+      "offset": 19174,
       "length": 11,
       "value": "\"info_blue\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16419,
+      "offset": 19348,
       "length": 18,
       "value": "\"info_transparent\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16566,
+      "offset": 19517,
       "length": 12,
       "value": "\"info_white\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16746,
+      "offset": 19719,
       "length": 31,
       "value": "\"knockoutContestantPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 16929,
+      "offset": 19924,
       "length": 23,
       "value": "\"knockoutDownPointPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17124,
+      "offset": 20141,
       "length": 33,
       "value": "\"knockoutFinalBackgroundGradient\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17305,
+      "offset": 20344,
       "length": 21,
       "value": "\"knockoutUpPointPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17514,
+      "offset": 20575,
       "length": 41,
       "value": "\"knockoutWorldCupFinalBackgroundGradient\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17723,
+      "offset": 20806,
       "length": 31,
       "value": "\"liveMatchThumbnailPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 17892,
+      "offset": 20997,
       "length": 17,
       "value": "\"logo_frame_DAZN\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18037,
+      "offset": 21164,
       "length": 11,
       "value": "\"nbaTrophy\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18191,
+      "offset": 21340,
       "length": 19,
       "value": "\"overview_capacity\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18343,
+      "offset": 21514,
       "length": 14,
       "value": "\"overview_cup\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18492,
+      "offset": 21685,
       "length": 15,
       "value": "\"overview_home\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18650,
+      "offset": 21865,
       "length": 19,
       "value": "\"overview_insights\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18812,
+      "offset": 22049,
       "length": 19,
       "value": "\"overview_location\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 18968,
+      "offset": 22227,
       "length": 16,
       "value": "\"overview_pitch\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19125,
+      "offset": 22406,
       "length": 18,
       "value": "\"overview_stadium\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19278,
+      "offset": 22581,
       "length": 15,
       "value": "\"overview_time\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19434,
+      "offset": 22759,
       "length": 18,
       "value": "\"overview_weather\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19593,
+      "offset": 22940,
       "length": 18,
       "value": "\"overview_whistle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19752,
+      "offset": 23121,
       "length": 18,
       "value": "\"pager2_firstPage\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 19913,
+      "offset": 23304,
       "length": 19,
       "value": "\"pager2_secondPage\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20073,
+      "offset": 23486,
       "length": 18,
       "value": "\"pager3_firstPage\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20234,
+      "offset": 23669,
       "length": 19,
       "value": "\"pager3_secondPage\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20394,
+      "offset": 23851,
       "length": 18,
       "value": "\"pager3_thirdPage\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20555,
+      "offset": 24034,
       "length": 19,
       "value": "\"participant_shirt\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20739,
+      "offset": 24240,
       "length": 31,
       "value": "\"participant_shirt_alpha_black\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 20935,
+      "offset": 24458,
       "length": 31,
       "value": "\"participant_shirt_alpha_white\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21102,
+      "offset": 24647,
       "length": 15,
       "value": "\"penaltyMissed\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21253,
+      "offset": 24820,
       "length": 15,
       "value": "\"penaltyScored\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21408,
+      "offset": 24997,
       "length": 17,
       "value": "\"playMediaCircle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21569,
+      "offset": 25180,
       "length": 19,
       "value": "\"playerPlaceholder\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21725,
+      "offset": 25347,
+      "length": 10,
+      "value": "\"plusSign\""
+    },
+    {
+      "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
+      "kind": "StringLiteral",
+      "offset": 25516,
       "length": 16,
       "value": "\"radio_selected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 21882,
+      "offset": 25695,
       "length": 18,
       "value": "\"radio_unselected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22024,
+      "offset": 25859,
       "length": 9,
       "value": "\"redCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22169,
+      "offset": 26026,
       "length": 15,
       "value": "\"redCardTilted\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22318,
+      "offset": 26197,
       "length": 14,
       "value": "\"redCircleBig\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22470,
+      "offset": 26371,
       "length": 16,
       "value": "\"redCircleSmall\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22612,
+      "offset": 26535,
       "length": 10,
       "value": "\"redGrade\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22760,
+      "offset": 26705,
       "length": 16,
       "value": "\"refereeWhistle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 22914,
+      "offset": 26881,
       "length": 16,
       "value": "\"searchSelector\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23072,
+      "offset": 27061,
       "length": 18,
       "value": "\"secondYellowCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23224,
+      "offset": 27235,
       "length": 14,
       "value": "\"shotMapField\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23380,
+      "offset": 27413,
       "length": 18,
       "value": "\"shotMapHalfField\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23535,
+      "offset": 27590,
       "length": 16,
       "value": "\"shotMap_circle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23684,
+      "offset": 27761,
       "length": 14,
       "value": "\"shotMap_goal\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 23845,
+      "offset": 27944,
       "length": 21,
       "value": "\"shotMap_innerCircle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24005,
+      "offset": 28126,
       "length": 17,
       "value": "\"shotMap_ownGoal\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24175,
+      "offset": 28318,
       "length": 24,
       "value": "\"shotMap_selectedCircle\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24335,
+      "offset": 28500,
       "length": 15,
       "value": "\"soccerBallRed\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24502,
+      "offset": 28689,
       "length": 23,
       "value": "\"soccerBallRedAndWhite\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24665,
+      "offset": 28874,
       "length": 17,
       "value": "\"soccerBallWhite\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24814,
+      "offset": 29045,
       "length": 13,
       "value": "\"soccerField\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 24977,
+      "offset": 29230,
       "length": 22,
       "value": "\"soccerFieldOnStadium\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25149,
+      "offset": 29424,
       "length": 22,
       "value": "\"soccerFormationField\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25307,
+      "offset": 29604,
       "length": 15,
       "value": "\"soccerStadium\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25466,
+      "offset": 29785,
       "length": 19,
       "value": "\"splitOneToTwoPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25629,
+      "offset": 29970,
       "length": 19,
       "value": "\"splitTwoToOnePath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25783,
+      "offset": 30146,
       "length": 15,
       "value": "\"star_selected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 25937,
+      "offset": 30322,
       "length": 17,
       "value": "\"star_unselected\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26088,
+      "offset": 30495,
       "length": 14,
       "value": "\"substitution\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26240,
+      "offset": 30669,
       "length": 16,
       "value": "\"substitutionIn\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26404,
+      "offset": 30855,
       "length": 21,
       "value": "\"substitutionInSmall\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26565,
+      "offset": 31038,
       "length": 17,
       "value": "\"substitutionOut\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26750,
+      "offset": 31245,
       "length": 31,
       "value": "\"suggestedFollowingMobileFrame\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 26949,
+      "offset": 31466,
       "length": 32,
       "value": "\"suggestedFollowingMobile_us_en\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27135,
+      "offset": 31674,
       "length": 24,
       "value": "\"suggestedFollowingStar\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27277,
+      "offset": 31838,
       "length": 6,
       "value": "\"tick\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27427,
+      "offset": 32010,
       "length": 19,
       "value": "\"triangleGreenDown\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27586,
+      "offset": 32191,
       "length": 17,
       "value": "\"triangleRedDown\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27738,
+      "offset": 32365,
       "length": 15,
       "value": "\"ui_actionMenu\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 27884,
+      "offset": 32533,
       "length": 13,
       "value": "\"ui_calendar\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28042,
+      "offset": 32713,
       "length": 20,
       "value": "\"ui_circleBackArrow\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28203,
+      "offset": 32896,
       "length": 18,
       "value": "\"ui_circleUpArrow\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28348,
+      "offset": 33063,
       "length": 11,
       "value": "\"ui_filter\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28504,
+      "offset": 33241,
       "length": 20,
       "value": "\"ui_magnifyingGlass\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28649,
+      "offset": 33408,
       "length": 10,
       "value": "\"ui_share\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28817,
+      "offset": 33598,
       "length": 26,
       "value": "\"varVideoAssistantReferee\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 28977,
+      "offset": 33780,
       "length": 14,
       "value": "\"verticalPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29153,
+      "offset": 33978,
       "length": 28,
       "value": "\"worldCupKnockoutBackground\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29349,
+      "offset": 34196,
       "length": 31,
       "value": "\"worldCupKnockoutDownPointPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29544,
+      "offset": 34413,
       "length": 29,
       "value": "\"worldCupKnockoutUpPointPath\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29695,
+      "offset": 34586,
       "length": 8,
       "value": "\"xClose\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29840,
+      "offset": 34753,
       "length": 16,
       "value": "\"xDelete_active\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 29997,
+      "offset": 34932,
       "length": 18,
       "value": "\"xDelete_inactive\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 30145,
+      "offset": 35102,
       "length": 12,
       "value": "\"yellowCard\""
     },
     {
       "filePath": "\/Users\/jonathan\/Library\/Developer\/Xcode\/DerivedData\/ITStatsAndScores-afhwhexmrzerrbaohxhhhjdbieri\/Build\/Intermediates.noindex\/ArchiveIntermediates\/ITStatsAndScores\/IntermediateBuildFilesPath\/ITStatsAndScores.build\/Release-iphonesimulator\/ITStatsAndScores.build\/DerivedSources\/GeneratedAssetSymbols.swift",
       "kind": "StringLiteral",
-      "offset": 30299,
+      "offset": 35278,
       "length": 18,
       "value": "\"yellowCardTilted\""
     }
